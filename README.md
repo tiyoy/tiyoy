@@ -69,7 +69,7 @@ Saya **Cecep Maulana**, seorang *Independent Web Developer* dan *Fullstack Devel
 | **[TiyoyPDF](https://github.com/tiyoy/TiyoyPDF)** | *Professional PDF tools* gratis & privat, diproses di browser tanpa unggah ke server. | `Next.js` `Tauri` `TypeScript` | [Live](https://tiyoypdf.vercel.app/) |
 | **[LiquidGlass Portfolio](https://github.com/tiyoy/LiquidGlass-Portfolio)** | Portofolio pribadi bergaya *Liquid Glass* dengan Lanyard 3D dan auto-sync GitHub. | `Astro` `Tailwind` `Three.js` | [Live](https://tiyoy.vercel.app/) |
 | **[PayLater](https://github.com/tiyoy/paylater)** | Buku kasbon & piutang kantin berbasis PWA dengan sinkronisasi Firestore. | `Next.js` `PWA` `Firestore` | [Live](https://paylater-mutant.vercel.app/) |
-| **[SiKoreksi](https://github.com/tiyoy/sikoreksi)** | Perancang LJK, pemindai, dan koreksi otomatis hasil ulangan siswa secara *offline*. | `Vanilla JS` `IndexedDB` `PWA` | [Repo](https://github.com/tiyoy/sikoreksi) |
+| **[Dompet Digital](https://github.com/tiyoy/dompet-digital)** | Catatan keuangan pribadi *offline-first* dengan multi-dompet, scan struk OCR, dan grafik laporan. | `Vanilla JS` `IndexedDB` `Canvas` `PWA` | [Live](https://dompet-tiyoy.vercel.app/) |
 
 <p align="center">
   <a href="https://github.com/tiyoy?tab=repositories">
