@@ -30,7 +30,7 @@
     <a href="https://facebook.com/tiyoy.gatez" target="_blank" rel="noopener">
       <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
     </a>
-    <a href="mailto:cecep.maulana@gmail.com">
+    <a href="mailto:cecep.maulana060@gmail.com">
       <img src="https://img.shields.io/badge/Email-0F52BA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -40,13 +40,13 @@
 
 ### 🧑‍💻 Tentang Saya
 
-Saya **Cecep Maulana**, seorang *Independent Web Developer* dan *Fullstack Developer* sekaligus *Tech & AI Enthusiast* dari Kabupaten Bogor, Indonesia. Saya merancang dan mengembangkan produk digital dari tahap konsep hingga siap pakai di produksi.
+Saya **Cecep Maulana**, seorang _Independent Web Developer_ dan _Fullstack Developer_ sekaligus _Tech & AI Enthusiast_ dari Kabupaten Bogor, Indonesia. Saya merancang dan mengembangkan produk digital dari tahap konsep hingga siap pakai di produksi.
 
-* 🚀 **Fokus Utama:** Aplikasi web fullstack dengan **Astro**, **Next.js (App Router)**, **React**, **TypeScript**, dan **Tailwind CSS**.
-* 📱 **Offline-First Enthusiast:** Merancang **PWA** ringan tanpa dependensi berat memanfaatkan *Vanilla JavaScript (ES6+)*, *IndexedDB*, dan *Service Workers*.
-* 🤖 **AI & Automation:** Integrasi LLM, alur kerja agen AI, dan *prompt engineering* untuk memangkas pekerjaan manual yang berulang.
-* 🎨 **UI/UX & Aksesibilitas:** Desain *mobile-first*, estetika *Liquid Glass*, kontras terukur, dan navigasi penuh via keyboard (WCAG 2.2).
-* 🌱 **Eksplorasi Saat Ini:** Otomatisasi *workflow* dengan GitHub Actions serta elemen 3D WebGL ringan berbasis **Three.js**.
+- 🚀 **Fokus Utama:** Aplikasi web fullstack dengan **Astro**, **Next.js (App Router)**, **React**, **TypeScript**, dan **Tailwind CSS**.
+- 📱 **Offline-First Enthusiast:** Merancang **PWA** ringan tanpa dependensi berat memanfaatkan _Vanilla JavaScript (ES6+)_, _IndexedDB_, dan _Service Workers_.
+- 🤖 **AI & Automation:** Integrasi LLM, alur kerja agen AI, dan _prompt engineering_ untuk memangkas pekerjaan manual yang berulang.
+- 🎨 **UI/UX & Aksesibilitas:** Desain _mobile-first_, estetika _Liquid Glass_, kontras terukur, dan navigasi penuh via keyboard (WCAG 2.2).
+- 🌱 **Eksplorasi Saat Ini:** Otomatisasi _workflow_ dengan GitHub Actions serta elemen 3D WebGL ringan berbasis **Three.js**.
 
 ---
 
@@ -62,14 +62,14 @@ Saya **Cecep Maulana**, seorang *Independent Web Developer* dan *Fullstack Devel
 
 ### 🌟 Proyek Pilihan
 
-| Proyek | Deskripsi Singkat | Tech Stack | Demo |
-| :--- | :--- | :--- | :---: |
-| **[Teras Quran](https://github.com/tiyoy/teras-quran)** | Al-Quran digital 30 juz *offline-first* yang ringan dan cepat. | `Astro` `Preact` `Tailwind v4` `Firebase` | [Live](https://teras-quran.vercel.app/) |
-| **[RekeningKu](https://github.com/tiyoy/RekeningKu)** | Direktori pembayaran digital untuk membagikan rekening bank, e-wallet, dan QRIS. | `Next.js` `Firebase` `Cloudinary` | [Live](https://rekeningku-roan.vercel.app/) |
-| **[TiyoyPDF](https://github.com/tiyoy/TiyoyPDF)** | *Professional PDF tools* gratis & privat, diproses di browser tanpa unggah ke server. | `Next.js` `Tauri` `TypeScript` | [Live](https://tiyoypdf.vercel.app/) |
-| **[LiquidGlass Portfolio](https://github.com/tiyoy/LiquidGlass-Portfolio)** | Portofolio pribadi bergaya *Liquid Glass* dengan Lanyard 3D dan auto-sync GitHub. | `Astro` `Tailwind` `Three.js` | [Live](https://tiyoy.vercel.app/) |
-| **[PayLater](https://github.com/tiyoy/paylater)** | Buku kasbon & piutang kantin berbasis PWA dengan sinkronisasi Firestore. | `Next.js` `PWA` `Firestore` | [Live](https://paylater-mutant.vercel.app/) |
-| **[Dompet Digital](https://github.com/tiyoy/dompet-digital)** | Catatan keuangan pribadi *offline-first* dengan multi-dompet, scan struk OCR, dan grafik laporan. | `Vanilla JS` `IndexedDB` `Canvas` `PWA` | [Live](https://dompet-tiyoy.vercel.app/) |
+| Proyek                                                                      | Deskripsi Singkat                                                                                 | Tech Stack                                |                    Demo                     |
+| :-------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :---------------------------------------- | :-----------------------------------------: |
+| **[Teras Quran](https://github.com/tiyoy/teras-quran)**                     | Al-Quran digital 30 juz _offline-first_ yang ringan dan cepat.                                    | `Astro` `Preact` `Tailwind v4` `Firebase` |   [Live](https://teras-quran.vercel.app/)   |
+| **[RekeningKu](https://github.com/tiyoy/RekeningKu)**                       | Direktori pembayaran digital untuk membagikan rekening bank, e-wallet, dan QRIS.                  | `Next.js` `Firebase` `Cloudinary`         | [Live](https://rekeningku-roan.vercel.app/) |
+| **[TiyoyPDF](https://github.com/tiyoy/TiyoyPDF)**                           | _Professional PDF tools_ gratis & privat, diproses di browser tanpa unggah ke server.             | `Next.js` `Tauri` `TypeScript`            |    [Live](https://tiyoypdf.vercel.app/)     |
+| **[LiquidGlass Portfolio](https://github.com/tiyoy/LiquidGlass-Portfolio)** | Portofolio pribadi bergaya _Liquid Glass_ dengan Lanyard 3D dan auto-sync GitHub.                 | `Astro` `Tailwind` `Three.js`             |      [Live](https://tiyoy.vercel.app/)      |
+| **[PayLater](https://github.com/tiyoy/paylater)**                           | Buku kasbon & piutang kantin berbasis PWA dengan sinkronisasi Firestore.                          | `Next.js` `PWA` `Firestore`               | [Live](https://paylater-mutant.vercel.app/) |
+| **[Dompet Digital](https://github.com/tiyoy/dompet-digital)**               | Catatan keuangan pribadi _offline-first_ dengan multi-dompet, scan struk OCR, dan grafik laporan. | `Vanilla JS` `IndexedDB` `Canvas` `PWA`   |  [Live](https://dompet-tiyoy.vercel.app/)   |
 
 <p align="center">
   <a href="https://github.com/tiyoy?tab=repositories">
@@ -96,14 +96,14 @@ Saya **Cecep Maulana**, seorang *Independent Web Developer* dan *Fullstack Devel
 
 <div align="center">
 
-| Platform | Kontak |
-| :--- | :--- |
-| 🌐 Website | [tiyoy.vercel.app](https://tiyoy.vercel.app/) |
-| 🐙 GitHub | [@tiyoy](https://github.com/tiyoy) |
-| 📸 Instagram | [@cecep.maulana_](https://instagram.com/cecep.maulana_) |
-| 📘 Facebook | [@tiyoy.gatez](https://facebook.com/tiyoy.gatez) |
-| ✉️ Email | [cecep.maulana@gmail.com](mailto:cecep.maulana@gmail.com) |
-| 📍 Lokasi | Kabupaten Bogor, Indonesia |
+| Platform     | Kontak                                                          |
+| :----------- | :-------------------------------------------------------------- |
+| 🌐 Website   | [tiyoy.vercel.app](https://tiyoy.vercel.app/)                   |
+| 🐙 GitHub    | [@tiyoy](https://github.com/tiyoy)                              |
+| 📸 Instagram | [@cecep.maulana\_](https://instagram.com/cecep.maulana_)        |
+| 📘 Facebook  | [@tiyoy.gatez](https://facebook.com/tiyoy.gatez)                |
+| ✉️ Email     | [cecep.maulana060@gmail.com](mailto:cecep.maulana060@gmail.com) |
+| 📍 Lokasi    | Kabupaten Bogor, Indonesia                                      |
 
 </div>
 
